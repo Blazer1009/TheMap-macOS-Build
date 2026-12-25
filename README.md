@@ -30,7 +30,7 @@ Play through 79 iconic, beginner-friendly rated classics (from Map Packs, Gauntl
 - and many more legendary GD creators!
 
 ## What's New in This Fork?
-- **100% Rated Levels:** Every single level across all 8 worlds is officially rated by RobTop — no unrated levels, no secret ways, and smooth difficulty progression from **1 star Auto** up to **Medium Demon**.
+- **100% Rated Levels:** Every single level across all 8 worlds is officially rated by RobTop — no unrated levels, no secret ways, and smooth difficulty progression from **1 star Auto** up to **Advanced Expert**.
 - **Strict Sequential Progression & Smart-Skip:** Beat levels in order from start to finish! Any level in the sequence that you've already beaten 100% in the past will automatically skip forward to your next unbeaten challenge.
 - **Full-World Clear Unlock:** The arrow to advance to the next World only appears once you have **100% cleared every single level** in your current World.
 - **Gauntlet-Style Path:** Added evenly spaced path dots connecting levels, classic Main Level navigation arrows, with support for **GD 2.2091** using Geode 6. 
@@ -42,22 +42,27 @@ Play through 79 iconic, beginner-friendly rated classics (from Map Packs, Gauntl
 - **W4 - Rising Hills:** Hard (4/5 Star) — A step up in speed
 - **W5 - Fierce Canyon:** Harder (6/7 Star) — Test your reflexes
 - **W6 - Storm Fortress:** Insane (8/9 Star) — Fast-paced challenges
-- **W7 - Demon Gate:** Easy Demon (10 Star) — Your first Demon trials
-- **W8 - Abyssal Core:** Medium Demon (10 Star) — The final showdown *(featuring MasterGame!)*
+- **W7 - Expert Gate:** Expert (10 Star) — Your first expert-level challenges.
+- **W8 - Abyssal Core:** Advanced Expert (10 Star) — The final showdown *(featuring MasterGame!)*
 
 
 ### Credits
-Huge thanks to **jarvisdevil** and the original 16 creators for building the foundation of **The Map**, and to **Geode SDK** for the modding tools! Thanks to **XboxGameBar8157** for the Rated Edition and **Blazer1009** for the macOS build configuration. 
+Huge thanks to **jarvisdevil** and the original 16 creators for building the foundation of **The Map**, and to **Geode SDK** for the modding tools! Thanks to **XboxGameBar8157** for the Rated Edition and **Blazer1009** for the macOS build configuration.
+
+> **Note:** Expert and Advanced Expert are alternative difficulty names used in this README. The original in-game difficulty ratings remain unchanged.
 
 ## Known Issues
-- **World Map Music:** Custom background music on the Worlds map screen does not play properly (and honestly, I'm too lazy to fix it right now, so this fork is staying as-is!). Levels themselves still play their normal music just fine.
+- **World Map Music:** Custom background music on the Worlds map screen currently does not play correctly. This issue is inherited from the upstream project. Individual levels still play their normal music without issues.
   
 ## How to Play
 To play The Map, open the creator menu and select "Worlds".  
   
 You now get to play a ton of levels from 8 different worlds!
   
-### (and finally)
-Thank you to the 19,000+ people who have played the demo of The Map, you guys are best .
-  
-I hope you have fun with the full version of The Map! (custom worlds next? sure)
+## Acknowledgements
+
+Thank you to everyone who supported the original version of The Map!
+
+This fork focuses on providing native macOS support while preserving the existing gameplay and features of the Rated Edition.
+
+Enjoy exploring all 8 worlds!
