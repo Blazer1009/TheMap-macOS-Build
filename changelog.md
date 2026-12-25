@@ -1,7 +1,7 @@
 # 2.1.3 (macOS fork)
 - Added native macOS support and a macOS GitHub Actions build target.
-- Apple Silicon: creator menu and World 1 map tested successfully.
-- Updated compatibility for Geometry Dash 2.2091 & Geode v6.0.0.
+- Apple Silicon: creator menu and World 1 map tested successfully on Geode 6.1.0.
+- Built against Geode SDK 6.0.0 for Geometry Dash 2.2091.
 # 2.1.2
 - Updated compatibility for Geometry Dash 2.2081 & Geode v5.
 - Replaced all 8 Worlds with 79 RobTop-rated levels (scaling from 1 star Auto to Medium Demon).
