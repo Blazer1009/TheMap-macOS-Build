@@ -1,7 +1,7 @@
 # The Map
 ## Geometry Dash 2.2091 / Geode 6.1.0 tested
 
-This fork adds native macOS support to [The Map (Rated Edition)](https://github.com/xboxgamebar8157-art/TheMap-XboxGD) v2.1.3. The macOS build uses Geode SDK 6.1.0 and has been tested on Geode 6.1.0 on an Apple Silicon Mac: the creator menu and World 1 map load successfully. Full gameplay and progression have not yet been verified.
+This fork adds native macOS support to [The Map (Rated Edition)](https://github.com/xboxgamebar8157-art/TheMap-XboxGD) v2.1.3. The macOS build configuration targets Geode SDK 6.1.0 and has been tested on Geode 6.1.0 on an Apple Silicon Mac: the creator menu and World 1 map load successfully. Full gameplay and progression have not yet been verified.
 
 ### Build targets
 
