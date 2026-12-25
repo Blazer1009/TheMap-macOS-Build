@@ -3,14 +3,23 @@ name: Build Geode Mod
 on:
   workflow_dispatch:
 
+permissions:
+  contents: read
+
 jobs:
   build:
+    timeout-minutes: 30
     strategy:
       fail-fast: false
       matrix:
         config:
           - name: Windows
             os: windows-latest
+            target: Win64
+
+          - name: macOS
+            os: macos-15
+            target: MacOS
 
           - name: Android32
             os: ubuntu-latest
@@ -24,11 +33,14 @@ jobs:
     runs-on: ${{ matrix.config.os }}
 
     steps:
-      - uses: actions/checkout@v5
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
 
       - name: Build the mod
-        uses: geode-sdk/build-geode-mod@main
+        uses: geode-sdk/build-geode-mod@dce36b35e1c3d9d8af92347760b12eba3caf4004
         with:
+          sdk: given
           combine: true
           target: ${{ matrix.config.target }}
 
@@ -38,10 +50,12 @@ jobs:
     needs: ['build']
 
     steps:
-      - uses: geode-sdk/build-geode-mod/combine@main
+      - uses: geode-sdk/build-geode-mod/combine@dce36b35e1c3d9d8af92347760b12eba3caf4004
         id: build
 
       - uses: actions/upload-artifact@v7
         with:
           name: Build Output
           path: ${{ steps.build.outputs.build-output }}
+          if-no-files-found: error
+          retention-days: 7

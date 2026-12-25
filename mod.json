@@ -1,41 +1,36 @@
 {
-	"geode": "5.11.2",
-	"gd": {
-		"win": "2.2081",
-		"android": "2.2081"
-	},
-	"id": "xboxgamebar8157.the_map_rated",
-	"name": "The Map (Rated Edition)",
-	"version": "v2.1.2",
-	"developer": "XboxGameBar8157",
-	"description": "Rated Edition of The Map in Geometry Dash (Originally by jarvisdevil).",
-	"dependencies": {
-		"geode.node-ids": ">=1.23.3"
-	},
-	"incompatibilities": {
-		"jarvisdevil.the_map": {
-			"version": "0.0.0",
-			"importance": "conflicting"
-		}
-	},
-	"resources": {
-		"spritesheets": {
-			"WorldSheet": [
-				"resources/world/*.png"
-			]
-		},
-		"sprites": [
-			"resources/backgrounds/*.png",
-			"resources/images/*.png"
-		]
-	},
-	"tags": [
-		"content",
-		"gameplay",
-		"online",
-		"universal"
-	],
-	"links": {
-		"source": "https://github.com/xboxgamebar8157-art/TheMap-XboxGD"
-	}
+    "geode": "6.0.0",
+    "gd": {
+        "win": "2.2091",
+        "android": "2.2091",
+        "mac": "2.2091"
+    },
+    "id": "jarvisdevil.the_map",
+    "name": "The Map (Rated Edition)",
+    "version": "v2.1.3",
+    "developer": "jarvisdevil & XboxGameBar8157",
+    "description": "Rated Edition by XboxGameBar8157, based on The Map by jarvisdevil, with macOS compatibility.",
+    "dependencies": {
+        "geode.node-ids": ">=1.24.1"
+    },
+    "resources": {
+        "spritesheets": {
+            "WorldSheet": [
+                "resources/world/*.png"
+            ]
+        },
+        "sprites": [
+            "resources/backgrounds/*.png",
+            "resources/images/*.png"
+        ]
+    },
+    "tags": [
+        "content",
+        "gameplay",
+        "online",
+        "universal"
+    ],
+    "links": {
+        "source": "https://github.com/Blazer1009/TheMap-macOS-Build"
+    }
 }
