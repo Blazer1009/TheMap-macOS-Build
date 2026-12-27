@@ -1,3 +1,9 @@
+## 2.1.4 (pending testing)
+- Updated the build target to Geode SDK 6.2.0 for Geometry Dash 2.2091.
+- Fixed packaging of the existing world map audio resource and resolved its full path before playback.
+- Start map music after entering the world screen, resume it on return, and restore normal menu music when opening level information or leaving the map.
+- Build and in-game verification pending.
+
 # 2.1.3 (macOS fork)
 - Added native macOS support and a macOS GitHub Actions build target.
 - Apple Silicon: creator menu and World 1 map tested successfully on Geode 6.1.0.

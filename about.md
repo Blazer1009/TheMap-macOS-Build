@@ -1,7 +1,7 @@
 # The Map
-## Geometry Dash 2.2091 / Geode 6.1.0 tested
+## Geometry Dash 2.2091 / Geode 6.2.0
 
-This fork adds native macOS support to [The Map (Rated Edition)](https://github.com/xboxgamebar8157-art/TheMap-XboxGD) v2.1.3. The macOS build configuration targets Geode SDK 6.1.0 and has been tested on Geode 6.1.0 on an Apple Silicon Mac: the creator menu and World 1 map load successfully. Full gameplay and progression have not yet been verified.
+This fork adds native macOS support to [The Map (Rated Edition)](https://github.com/xboxgamebar8157-art/TheMap-XboxGD) v2.1.3. This fork's v2.1.4 update targets Geode SDK 6.2.0. The previous build was tested on Geode 6.1.0 on an Apple Silicon Mac: the creator menu and World 1 map load successfully. The new build, music fix, and full gameplay progression still require runtime testing.
 
 ### Build targets
 
@@ -52,7 +52,7 @@ Huge thanks to **jarvisdevil** and the original 16 creators for building the fou
 > **Note:** Expert and Advanced Expert are alternative difficulty names used in this description. The original in-game difficulty ratings remain unchanged.
 
 ## Known Issues
-- **World Map Music:** Custom background music on the Worlds map screen currently does not play correctly. This issue is inherited from the upstream project. Individual levels still play their normal music without issues.
+- **World Map Music:** v2.1.4 addresses the missing music resource and restores playback when returning to the world map. The fix is pending in-game verification. Individual levels retain their normal music.
   
 ## How to Play
 To play The Map, open the creator menu and select "Worlds".  

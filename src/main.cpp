@@ -39,6 +39,8 @@ public:
         GameLevelManager::get()->m_levelDownloadDelegate = nullptr;
         if (!level) return;
 
+        // Restore the normal menu track before opening a level's information.
+        GameManager::get()->fadeInMenuMusic();
         auto scene = LevelInfoLayer::scene(level, false);
         scene->setUserObject("is-world-level"_spr, CCBool::create(true));
         CCDirector::get()->pushScene(CCTransitionFade::create(0.5f, scene));
@@ -60,6 +62,26 @@ class WorldsLayer : public cocos2d::CCLayer {
 protected:
     int m_currentWorld = 1;
     int m_totalWorlds = 8;
+    bool m_mapVisible = false;
+    std::string m_worldMusic;
+
+    void playWorldMusic() {
+        if (m_worldMusic.empty()) return;
+
+        // Geode's packager copies resources.files into the mod's resource directory.
+        auto path = Mod::get()->getResourcesDir() / m_worldMusic;
+        if (!path.exists()) {
+            log::warn("World map music is missing: {}", path.string());
+            GameManager::get()->fadeInMenuMusic();
+            return;
+        }
+
+        auto engine = FMODAudioEngine::sharedEngine();
+        auto filename = path.string();
+        if (!engine->isMusicPlaying(filename, 0)) {
+            engine->playMusic(filename, true, 0.5f, 0);
+        }
+    }
 
 public:
     static WorldsLayer* create(int world = 1) {
@@ -139,6 +161,17 @@ public:
         this->schedule(schedule_selector(WorldsLayer::refreshLvls), 1.0f);
         return true;
     }
+    void onEnterTransitionDidFinish() override {
+        CCLayer::onEnterTransitionDidFinish();
+        m_mapVisible = true;
+        this->playWorldMusic();
+    }
+
+    void onExit() override {
+        m_mapVisible = false;
+        CCLayer::onExit();
+    }
+
     void loadWorld(int world) {
         m_currentWorld = world;
         auto win = CCDirector::get()->getWinSize();
@@ -146,7 +179,7 @@ public:
 
         std::string titleStr = fmt::format("World {}", world);
         std::string descStr = "";
-        std::string audioStr = "TinyGroove.mp3"_spr;
+        std::string audioStr = "TinyGroove.mp3";
 
         if (world >= 1 && world <= static_cast<int>(worlds.size())) {
             titleStr = worlds[world - 1].title;
@@ -154,9 +187,8 @@ public:
             audioStr = worlds[world - 1].audio;
         }
 
-        if (!audioStr.empty()) {
-            FMODAudioEngine::sharedEngine()->playMusic(audioStr, true, 0.5f, 0);
-        }
+        m_worldMusic = audioStr;
+        if (m_mapVisible) this->playWorldMusic();
 
         if (auto oldBg = this->getChildByID("world-bg")) {
             oldBg->removeFromParentAndCleanup(true);

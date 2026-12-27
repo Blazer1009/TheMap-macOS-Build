@@ -127,13 +127,13 @@ struct World {
 
 inline std::vector<World> getWorlds(float width, float height) {
     return {
-        {"W1 - Auto Genesis", "Relax and enjoy the rhythm (Auto 1*)", "TinyGroove.mp3"_spr, getWorldLevels(width, height, 1)},
-        {"W2 - Breeze Plains", "Your first jumps (Easy 2*)", "TinyGroove.mp3"_spr, getWorldLevels(width, height, 2)},
-        {"W3 - Steady Path", "Building your timing (Normal 3*)", "TinyGroove.mp3"_spr, getWorldLevels(width, height, 3)},
-        {"W4 - Rising Hills", "A step up in speed (Hard 4*-5*)", "TinyGroove.mp3"_spr, getWorldLevels(width, height, 4)},
-        {"W5 - Fierce Canyon", "Test your reflexes (Harder 6*-7*)", "TinyGroove.mp3"_spr, getWorldLevels(width, height, 5)},
-        {"W6 - Storm Fortress", "Fast-paced challenges (Insane 8*-9*)", "TinyGroove.mp3"_spr, getWorldLevels(width, height, 6)},
-        {"W7 - Demon Gate", "Your first Demon trials (Easy Demon)", "TinyGroove.mp3"_spr, getWorldLevels(width, height, 7)},
-        {"W8 - Abyssal Core", "The final Medium Demon showdown!", "TinyGroove.mp3"_spr, getWorldLevels(width, height, 8)}
+        {"W1 - Auto Genesis", "Relax and enjoy the rhythm (Auto 1*)", "TinyGroove.mp3", getWorldLevels(width, height, 1)},
+        {"W2 - Breeze Plains", "Your first jumps (Easy 2*)", "TinyGroove.mp3", getWorldLevels(width, height, 2)},
+        {"W3 - Steady Path", "Building your timing (Normal 3*)", "TinyGroove.mp3", getWorldLevels(width, height, 3)},
+        {"W4 - Rising Hills", "A step up in speed (Hard 4*-5*)", "TinyGroove.mp3", getWorldLevels(width, height, 4)},
+        {"W5 - Fierce Canyon", "Test your reflexes (Harder 6*-7*)", "TinyGroove.mp3", getWorldLevels(width, height, 5)},
+        {"W6 - Storm Fortress", "Fast-paced challenges (Insane 8*-9*)", "TinyGroove.mp3", getWorldLevels(width, height, 6)},
+        {"W7 - Demon Gate", "Your first Demon trials (Easy Demon)", "TinyGroove.mp3", getWorldLevels(width, height, 7)},
+        {"W8 - Abyssal Core", "The final Medium Demon showdown!", "TinyGroove.mp3", getWorldLevels(width, height, 8)}
     };
 }

@@ -1,5 +1,5 @@
 {
-    "geode": "6.1.0",
+    "geode": "6.2.0",
     "gd": {
         "win": "2.2091",
         "android": "2.2091",
@@ -7,7 +7,7 @@
     },
     "id": "jarvisdevil.the_map",
     "name": "The Map (Rated Edition)",
-    "version": "v2.1.3",
+    "version": "v2.1.4",
     "developer": "jarvisdevil & XboxGameBar8157",
     "description": "Rated Edition by XboxGameBar8157, based on The Map by jarvisdevil, with macOS compatibility.",
     "dependencies": {
@@ -22,6 +22,9 @@
         "sprites": [
             "resources/backgrounds/*.png",
             "resources/images/*.png"
+        ],
+        "files": [
+            "resources/music/TinyGroove.mp3"
         ]
     },
     "tags": [
