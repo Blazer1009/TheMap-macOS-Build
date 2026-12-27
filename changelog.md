@@ -1,8 +1,13 @@
-## 2.1.4 (pending testing)
+## 2.1.5 (pending testing)
+- Enabled Escape/back-key navigation on the Worlds screen.
+- Escape closes the info overlay first, or returns to the creator menu using the existing back-button behavior.
+- Prevented repeated back requests during the scene transition.
+
+## 2.1.4
 - Updated the build target to Geode SDK 6.2.0 for Geometry Dash 2.2091.
 - Fixed packaging of the existing world map audio resource and resolved its full path before playback.
 - Start map music after entering the world screen, resume it on return, and restore normal menu music when opening level information or leaving the map.
-- Build and in-game verification pending.
+- macOS build succeeded and World map background music was confirmed working on Apple Silicon. Return-to-map and menu-music switching remain unverified.
 
 # 2.1.3 (macOS fork)
 - Added native macOS support and a macOS GitHub Actions build target.

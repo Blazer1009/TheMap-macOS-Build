@@ -96,6 +96,7 @@ public:
 
     bool init(int world) {
         if (!CCLayer::init()) return false;
+        this->setKeypadEnabled(true);
         m_currentWorld = world;
         auto win = CCDirector::get()->getWinSize();
         m_totalWorlds = static_cast<int>(getWorlds(win.width, win.height).size());
@@ -387,7 +388,19 @@ public:
         if (auto m = this->getChildByID("promo-menu")) m->removeFromParentAndCleanup(true);
     }
 
+    void keyBackClicked() override {
+        if (!m_mapVisible) return;
+        // Escape closes the info overlay first, then leaves the map.
+        if (this->getChildByID("help-me")) {
+            this->onClosePromo(nullptr);
+            return;
+        }
+        this->onBack(nullptr);
+    }
+
     void onBack(CCObject*) {
+        if (!m_mapVisible) return;
+        m_mapVisible = false;
         s_delegate.isDownloading = false;
         GameLevelManager::get()->m_levelDownloadDelegate = nullptr;
         GameManager::get()->fadeInMenuMusic();
