@@ -1,11 +1,11 @@
 # The Map
 ## Geometry Dash 2.2091 / Geode 6.2.0
 
-This fork adds native macOS support to [The Map (Rated Edition)](https://github.com/xboxgamebar8157-art/TheMap-XboxGD) v2.1.3. This fork targets Geode SDK 6.2.0. In v2.1.4, background music was confirmed working on Apple Silicon. v2.1.5 adds Escape/back-key handling; this new build and full gameplay progression still require runtime testing.
+This fork adds native macOS support to [The Map (Rated Edition)](https://github.com/xboxgamebar8157-art/TheMap-XboxGD) v2.1.3. The current version, v2.1.5, targets Geode SDK 6.2.0 and has passed all 10 runtime checks on an Apple Silicon MacBook Air (M2) running Geometry Dash 2.2091.
 
 ### Build targets
 
-- macOS (Apple Silicon and Intel; Intel runtime not tested)
+- macOS (Apple Silicon and Intel; Apple Silicon runtime tested, Intel runtime not tested)
 - Windows
 - Android (32-bit and 64-bit)
 
@@ -51,9 +51,24 @@ Huge thanks to **jarvisdevil** and the original 16 creators for building the fou
 
 > **Note:** Expert and Advanced Expert are alternative difficulty names used in this README. The original in-game difficulty ratings remain unchanged.
 
-## Known Issues
-- **World Map Music:** Background playback was confirmed working on Apple Silicon in v2.1.4. Resuming playback after returning from a level and restoring menu music still need verification.
-- **Escape navigation:** v2.1.5 adds keyboard back navigation. In-game verification is pending.
+## macOS Testing (v2.1.5)
+
+Tested on a MacBook Air (M2) with Geometry Dash 2.2091 and Geode 6.2.0 on December 27, 2026. **All 10 checks passed.**
+
+- [x] Game launches without crashing.
+- [x] Worlds button opens the map.
+- [x] Map background music plays.
+- [x] Escape returns to the creator menu.
+- [x] Escape closes the information popup first.
+- [x] Original menu music resumes when leaving Worlds.
+- [x] Levels load and play normally.
+- [x] Returning from a level restores map music.
+- [x] Regular back arrow still works.
+- [x] Progress is preserved after restarting Geometry Dash.
+
+## Test Coverage
+
+The above results apply to the tested Apple Silicon configuration. Intel macOS, Windows, Android, and complete progression through all eight worlds have not been verified for v2.1.5.
   
 ## How to Play
 To play The Map, open the creator menu and select "Worlds".  
